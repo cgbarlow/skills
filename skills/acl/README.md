@@ -24,6 +24,10 @@ Or just ask: "turn this Teams thread into ACL", "write a handoff in ACL".
 | `record` | Fixed `@DOC v1.2` record ([format](references/record-format.md)) |
 | `check` | Compare an ACL output with its source |
 
+## What's bundled
+
+The skill is self-contained. `references/prompts.md` holds the Quick start prompt to paste into other agents, an extended prompt, and worked examples for every mode. `references/record-format.md` covers the `@DOC v1.2` record.
+
 ## Checker
 
 `scripts/acl_check.py` flags added or dropped numbers, altered quotes and code, unclosed fences, and dropped negations or hedges. Standard library only.

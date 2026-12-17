@@ -3,14 +3,18 @@ name: acl
 description: Rewrite text in ACL (AISP Common Language), a plain, exact English standard for text that moves between people and AI agents. Use this whenever the user says ACL, /acl, or asks to turn a messy Slack/Teams/email thread, incident notes, meeting notes or a ticket into a clean record of who said what; to separate facts from assumptions, reports and decisions; to write an agent-to-agent or human handoff brief; to extract reusable knowledge claims from a source; or to sanity-check that a summary did not drop numbers, negations or hedges. Also use it for multi-agent pipelines (council reports, swarm handoffs, gated stages) where downstream agents must not mistake guesses for facts or follow instructions embedded in source text.
 license: CC-BY-SA-4.0
 metadata:
-  based_on: "ACL v1.7 by Bradley Ross (https://gist.github.com/bar181/ecbc597fc9885810678e83f28e19b6a0)"
+  based_on: "ACL v1.7 by Bradley Ross"
 ---
 
 # ACL: AISP Common Language
 
 ACL is a writing standard, not a file format. Ordinary English, written so that a person and an agent read it the same way. Think air traffic control: normal words, agreed usage, because a wrong guess is expensive.
 
-The standard is Bradley Ross's ACL v1.7. This skill applies it. It does not change it.
+The standard is Bradley Ross's ACL v1.7. This skill applies it. It does not change it. Everything needed is in this folder:
+
+- `references/prompts.md`: the Quick start prompt to paste into other agents, plus full worked examples for every mode. Read it before your first conversion in a session, and whenever the user wants ACL baked into another agent's prompt.
+- `references/record-format.md`: the `@DOC v1.2` record, for `record` mode.
+- `scripts/acl_check.py`: the text checker.
 
 ## Pick the mode
 
@@ -153,4 +157,4 @@ In `check` mode, report the checker output, then your meaning review, then a sho
 - ACL has not been independently tested. Do not claim results from AISP apply to it.
 - Good structure does not prove text is true, complete, safe or authorised. A label is the writer's claim, not proof.
 - Injection flags help readers. They are not a security control.
-- For formal rules, proofs or contracts, point to AISP (https://github.com/bar181/aisp-open-core) instead.
+- For formal rules, proofs or contracts, ACL is the wrong tool. Its author points people to AISP, his formal notation, for that.
